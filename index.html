@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12th Warriors — ArroDot</title>
+<meta name="description" content="12th Warriors 공식 홈페이지. 화살표 퍼즐로 숨은 풍경을 완성하는 모바일 게임 ArroDot을 만나보세요.">
+<meta property="og:title" content="12th Warriors — ArroDot">
+<meta property="og:image" content="https://ddarazy-web.github.io/images/alpine.png">
+<meta property="og:url" content="https://ddarazy-web.github.io/">
+<link rel="icon" href="images/studio.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="images/studio.png" alt="">12th Warriors</a>
+<nav><a href="#play" data-en="Game">게임 소개</a><a href="#support" data-en="Support">고객지원</a><button id="language" lang="en">EN</button></nav></header>
+<main>
+<section class="hero">
+<div class="intro">
+<div class="tag"><i></i> ANDROID &nbsp; / &nbsp; PUZZLE</div>
+<h1><img src="images/arrodot.png" alt="ArroDot"></h1>
+<h2 data-en="Follow the arrows.">화살표를 따라가면</h2>
+<h2 data-en="Find a hidden world.">풍경이 펼쳐져요.</h2>
+<p data-en="Clear the arrows one by one. Watch the dots turn into a painting, from a sunlit Alpine lake to a quiet teahouse.">화살표를 하나씩 빼내면 작은 점들이 그림이 됩니다. 햇살 가득한 알프스 호수에서 홍등 아래 작은 찻집까지, 나만의 풍경을 모아 보세요.</p>
+<a class="cta" href="#play"><span data-en="How to play">플레이 방법</span> ↓</a>
+</div>
+<figure aria-label="ArroDot">
+<div class="photo">
+<img src="images/alpine.png" width="720" height="720" alt="Alpine lake" fetchpriority="high">
+<img src="images/tea.png" width="720" height="720" alt="Teahouse" hidden>
+</div>
+<figcaption><span id="counter">01 / 02</span><strong aria-live="polite"><span data-en="An Alpine lake">알프스 호숫가</span><span hidden data-en="The lantern teahouse">홍등 아래 작은 찻집</span></strong>
+<button aria-label="이전 풍경 / Previous" id="prev">←</button><button aria-label="다음 풍경 / Next" id="next">→</button></figcaption>
+</figure>
+</section>
+<section class="guide" id="play">
+<div class="phone"><img loading="lazy" src="images/AlpinePlay.png" width="412" height="860" alt="ArroDot gameplay"></div>
+<div><div class="tag">HOW TO PLAY</div><h2 data-en="Which arrow goes first?">어떤 화살표부터 뺄까요?</h2>
+<ol>
+<li><b data-en="Look for a clear path">열린 길을 찾아요</b><p data-en="Follow the arrowhead. Tap an arrow with nothing in its way to send it off the board.">화살촉이 가리키는 방향을 살펴보세요. 앞이 비어 있는 화살표를 누르면 보드 밖으로 빠져나갑니다.</p></li>
+<li><b data-en="Make room for the next arrow">다음 길을 열어요</b><p data-en="Each arrow you remove can free another. A blocked arrow costs one heart.">한 화살표가 빠지면 막혀 있던 길이 열려요. 다른 화살표와 부딪히면 하트 하나를 잃습니다.</p></li>
+<li><b data-en="Fill your album">그림을 모아요</b><p data-en="Clear the board to reveal a piece. Finish a picture and see it take its place in the landscape.">퍼즐을 풀 때마다 그림 조각을 얻어요. 조각을 모두 모으면 완성한 그림이 풍경에 자리 잡습니다.</p></li>
+</ol></div></section>
+<section id="support" class="support">
+<div><div class="tag">12TH WARRIORS</div><h2 data-en="Get in touch">일반 문의</h2>
+<p data-en="Questions or feedback about ArroDot? Open a public GitHub issue. Please leave out personal information and account details.">ArroDot에 대한 질문이나 의견을 GitHub Issues에 남겨주세요. 게시물은 누구나 볼 수 있으니 개인정보와 계정 정보는 적지 마세요.</p></div>
+<a class="cta" href="https://github.com/ddarazy-web/ddarazy-web.github.io/issues/new"><span data-en="Open an issue">문의 작성하기</span> ↗</a>
+</section>
+</main>
+<footer><span>© 12th Warriors</span><a href="privacy.html" data-en="Privacy policy">개인정보처리방침</a></footer>
+</body></html>

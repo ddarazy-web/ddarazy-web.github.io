@@ -1,0 +1,57 @@
+*{box-sizing:border-box}
+:root{--red:#c80820;--line:#dfd9ce;--ink:#211e1a;--cream:#fcf8f0}
+body{background:var(--cream);color:var(--ink);margin:auto;font-family:Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{font:inherit;background:none;border:1px solid #cfc8bc;border-radius:30px}
+a:hover,button:hover{color:var(--red)}
+header,section,footer{width:min(1160px,88%);margin:auto}
+header,nav,.brand,footer,.support,figcaption,.cta,.tag{display:flex;align-items:center}
+header,footer,.support{justify-content:space-between}
+header{height:94px;border-bottom:1px solid var(--line)}
+.brand{font-size:23px;letter-spacing:-1px;font-weight:900;gap:10px}
+.brand img{width:58px;mix-blend-mode:multiply}
+nav{gap:34px;font-size:15px;font-weight:700}
+#language{font-size:13px;min-width:52px;min-height:38px}
+.hero,.guide{display:grid;align-items:center;grid-template-columns:44% 50%;justify-content:space-between;padding:76px 0 94px}
+.tag{color:var(--red);font-size:12px;letter-spacing:2px;font-weight:800;gap:10px}
+i{width:9px;height:9px;border-radius:50%;background:currentColor}
+h1{margin:28px 0 36px;line-height:0}
+h1 img{width:min(94%,410px)}
+h2{margin:0;font-size:clamp(30px,3.45vw,49px);letter-spacing:-.055em;line-height:1.22}
+p{line-height:1.8;color:#60594f;max-width:27em;font-size:17px;letter-spacing:-.02em;margin:22px 0 30px}
+.cta{display:inline-flex;gap:26px;background:var(--ink);color:white;border-radius:32px;padding:17px 26px;font-weight:700;white-space:nowrap}
+.cta:hover{background:var(--red);color:white}
+figure{margin:0;padding:15px 15px 0;background:white;box-shadow:0 16px 40px #65481224,0 1px 4px #65481215;transform:rotate(2deg);position:relative}
+figure:before{content:'';position:absolute;z-index:1;left:34%;top:-15px;width:32%;height:38px;transform:rotate(-7deg);background:#e7d5a9bf;clip-path:polygon(1% 0,100% 0,99% 28%,100% 65%,99% 100%,0 100%,1% 68%,0 40%)}
+.photo{touch-action:pan-y pinch-zoom}
+.photo img,.phone img{width:100%;height:auto;vertical-align:middle}
+figcaption{gap:10px;padding:14px 3px}
+#counter{font:700 13px monospace;color:var(--red)}
+figcaption strong{margin-right:auto;font-size:16px;letter-spacing:-.04em}
+figcaption button{width:44px;height:44px;font-size:22px}
+.guide,.support,footer{border-top:1px solid var(--line)}
+.guide{grid-template-columns:41% 54%;padding:86px 0}
+.phone{width:min(70%,272px);margin:auto;transform:rotate(-4deg);background:white;border:8px solid var(--ink);border-radius:36px;overflow:hidden;box-shadow:0 15px 38px #62482925}
+.tag+h2{margin-top:20px}
+ol{padding:0;list-style:none;margin:36px 0 0;counter-reset:item}
+li{padding:18px 0 18px 56px;position:relative;counter-increment:item;border-top:1px solid var(--line);font-size:21px}
+li:before{content:"0" counter(item);color:var(--red);position:absolute;left:0;font:bold 18px monospace}
+li p{margin:6px 0 0;font-size:16px}
+.support{padding:72px 0;gap:26px}
+.support p{max-width:36em;margin-bottom:0}
+footer{padding:28px 0 44px;font-size:14px;color:#60594f}
+article{width:min(740px,88%);margin:70px auto}
+article h1{font-size:34px;line-height:1.3}
+article h2{font-size:22px;letter-spacing:-.03em}
+article a{color:#a6001a;text-decoration:underline}
+@media(max-width:780px){
+header{height:76px}.brand{font-size:18px;gap:4px}.brand img{width:42px}nav{gap:14px;font-size:13px}nav a:first-child{display:none}
+.hero,.guide{grid-template-columns:1fr;gap:48px;padding:48px 0}
+h1{margin:22px 0 25px}h1 img{width:80%}h2{font-size:clamp(28px,7.7vw,40px)}
+p{font-size:16px;margin:16px 0 22px}
+figure{padding:9px 9px 0;transform:rotate(1deg)}
+figcaption{gap:5px;padding:9px 0}figcaption strong{font-size:14px}figcaption button{width:38px;height:38px;padding:0}#counter{font-size:11px}
+.guide .phone{grid-row:2;width:min(61%,230px)}.support{align-items:flex-start;flex-direction:column;padding:48px 0}
+li{padding-left:40px}footer{font-size:13px}
+}
+@media(max-width:370px){.brand{font-size:16px}#counter{display:none}nav{gap:6px}}
