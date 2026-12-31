@@ -1,52 +1,34 @@
 <!doctype html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>12th Warriors — ArroDot</title>
-<meta name="description" content="12th Warriors 공식 홈페이지. 화살표 퍼즐로 숨은 풍경을 완성하는 모바일 게임 ArroDot을 만나보세요.">
-<meta property="og:title" content="12th Warriors — ArroDot">
-<meta property="og:image" content="https://ddarazy-web.github.io/images/alpine.png">
-<meta property="og:url" content="https://ddarazy-web.github.io/">
-<link rel="icon" href="images/studio.png">
-<link rel="stylesheet" href="style.css">
-<script defer src="site.js"></script>
-</head>
-<body>
-<header><a class="brand" href="./"><img src="images/studio.png" alt="">12th Warriors</a>
-<nav><a href="#play" data-en="Game">게임 소개</a><a href="#support" data-en="Support">고객지원</a><button id="language" lang="en">EN</button></nav></header>
-<main>
-<section class="hero">
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ArrowDot · 홈 | 12th Warriors</title><link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="site.css">
+<link rel="alternate" hreflang="en" href="index.en.html"></head>
+<body><header><a class="brand" href="index.html"><img src="assets/logo.png" alt="ArrowDot"></a>
+<nav><a href="index.html#support">고객지원</a><a class="lang" href="index.en.html">English</a></nav></header>
+<main><section class="hero">
 <div class="intro">
-<div class="tag"><i></i> ANDROID &nbsp; / &nbsp; PUZZLE</div>
-<h1><img src="images/arrodot.png" alt="ArroDot"></h1>
-<h2 data-en="Follow the arrows.">화살표를 따라가면</h2>
-<h2 data-en="Find a hidden world.">풍경이 펼쳐져요.</h2>
-<p data-en="Clear the arrows one by one. Watch the dots turn into a painting, from a sunlit Alpine lake to a quiet teahouse.">화살표를 하나씩 빼내면 작은 점들이 그림이 됩니다. 햇살 가득한 알프스 호수에서 홍등 아래 작은 찻집까지, 나만의 풍경을 모아 보세요.</p>
-<a class="cta" href="#play"><span data-en="How to play">플레이 방법</span> ↓</a>
+<div class="eyebrow"><i></i> ARROWDOT &nbsp; / &nbsp; PUZZLE</div>
+<h1>화살표 하나씩,<br><em>세계를 한 장씩</em></h1>
+<p>앞이 트인 화살표부터 톡톡 눌러 보세요.<br>퍼즐을 풀 때마다 그림 속 여행지가 완성돼요.</p>
+<a class="ticket" href="#support">게임 이용 안내 <span>↓</span></a>
 </div>
-<figure aria-label="ArroDot">
-<div class="photo">
-<img src="images/alpine.png" width="720" height="720" alt="Alpine lake" fetchpriority="high">
-<img src="images/tea.png" width="720" height="720" alt="Teahouse" hidden>
+<div class="album">
+<figure><img id="picture" src="assets/alpine.webp" alt="알프스의 호숫가 마을">
+<figcaption aria-live="polite"><b>여행지 <span id="number">01</span></b><strong id="place">알프스의 호숫가 마을</strong></figcaption></figure>
+<div class="strip" role="group" aria-label="여행지 선택"><button aria-pressed='true' data-id='alpine' data-number='01' aria-label='알프스의 호숫가 마을'><img src='assets/alpine.webp' alt=''></button><button aria-pressed='false' data-id='busan' data-number='03' aria-label='햇살 아래 광안대교'><img src='assets/busan.webp' alt=''></button><button aria-pressed='false' data-id='aurora' data-number='04' aria-label='오로라가 춤추는 밤'><img src='assets/aurora.webp' alt=''></button><button aria-pressed='false' data-id='paris' data-number='05' aria-label='파리의 어느 오후'><img src='assets/paris.webp' alt=''></button></div>
+</div></section>
+<section id="support"><h2>고객지원</h2>
+<div class="cards">
+<a href="privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6z M8 12l3 3 5-6"/></svg><span>개인정보 처리방침</span>↗</a>
+<a href="terms.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h10l4 4v16H5z M14 2v6h5M9 12h6m-6 4h5"/></svg><span>서비스 이용약관</span>↗</a>
+<a href="account-deletion.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20q0-6 8-6 2 0 3 1M16 18h6"/></svg><span>게임 계정 삭제 요청</span>↗</a>
 </div>
-<figcaption><span id="counter">01 / 02</span><strong aria-live="polite"><span data-en="An Alpine lake">알프스 호숫가</span><span hidden data-en="The lantern teahouse">홍등 아래 작은 찻집</span></strong>
-<button aria-label="이전 풍경 / Previous" id="prev">←</button><button aria-label="다음 풍경 / Next" id="next">→</button></figcaption>
-</figure>
-</section>
-<section class="guide" id="play">
-<div class="phone"><img loading="lazy" src="images/AlpinePlay.png" width="412" height="860" alt="ArroDot gameplay"></div>
-<div><div class="tag">HOW TO PLAY</div><h2 data-en="Which arrow goes first?">어떤 화살표부터 뺄까요?</h2>
-<ol>
-<li><b data-en="Look for a clear path">열린 길을 찾아요</b><p data-en="Follow the arrowhead. Tap an arrow with nothing in its way to send it off the board.">화살촉이 가리키는 방향을 살펴보세요. 앞이 비어 있는 화살표를 누르면 보드 밖으로 빠져나갑니다.</p></li>
-<li><b data-en="Make room for the next arrow">다음 길을 열어요</b><p data-en="Each arrow you remove can free another. A blocked arrow costs one heart.">한 화살표가 빠지면 막혀 있던 길이 열려요. 다른 화살표와 부딪히면 하트 하나를 잃습니다.</p></li>
-<li><b data-en="Fill your album">그림을 모아요</b><p data-en="Clear the board to reveal a piece. Finish a picture and see it take its place in the landscape.">퍼즐을 풀 때마다 그림 조각을 얻어요. 조각을 모두 모으면 완성한 그림이 풍경에 자리 잡습니다.</p></li>
-</ol></div></section>
-<section id="support" class="support">
-<div><div class="tag">12TH WARRIORS</div><h2 data-en="Get in touch">일반 문의</h2>
-<p data-en="Questions or feedback about ArroDot? Open a public GitHub issue. Please leave out personal information and account details.">ArroDot에 대한 질문이나 의견을 GitHub Issues에 남겨주세요. 게시물은 누구나 볼 수 있으니 개인정보와 계정 정보는 적지 마세요.</p></div>
-<a class="cta" href="https://github.com/ddarazy-web/ddarazy-web.github.io/issues/new"><span data-en="Open an issue">문의 작성하기</span> ↗</a>
-</section>
+<details id="play"><summary>화살표 퍼즐은 어떻게 푸나요?</summary>화살촉이 가리키는 방향에 다른 화살표가 없는지 살펴보세요. 길이 열렸을 때 누르면 화살표가 빠져나가요. 연속으로 성공해 게이지를 채우면 프리즘으로 여러 화살표를 한 번에 보낼 수 있어요.</details>
+<details><summary>기기를 바꾸려면 어떻게 저장하나요?</summary>기존 기기에서 설정 → 계정으로 이동해 Google 계정을 연결하세요. ‘지금 저장’을 누르고 마지막 저장 시각을 확인한 뒤 새 기기에서 같은 계정으로 로그인하세요. 진행 중인 퍼즐 수순은 옮겨지지 않아요.</details>
+
+<details><summary>구매한 광고 제거 혜택이 보이지 않아요.</summary>구매할 때 게임에 로그인한 계정으로 인터넷에 연결하면 혜택을 자동 확인해요. 실패하면 ‘다시 확인’을 눌러 주세요. 추가 힌트와 부활을 위한 보상형 광고는 유지돼요.</details>
+<p>도움이 더 필요하신가요? &nbsp;<a href="mailto:ddarazy@gmail.com?subject=ArrowDot%20Support">이메일로 문의하기 →</a></p>
+</section><script src="album.js"></script>
+
 </main>
-<footer><span>© 12th Warriors</span><a href="privacy.html" data-en="Privacy policy">개인정보처리방침</a></footer>
+<footer><span>© 12th Warriors</span><nav><a href='privacy.html'>개인정보 처리방침</a><a href='terms.html'>이용약관</a><a href='account-deletion.html'>계정 삭제 요청</a></nav><a href="mailto:ddarazy@gmail.com">ddarazy@gmail.com</a></footer>
 </body></html>
